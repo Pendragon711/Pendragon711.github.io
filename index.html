@@ -86,10 +86,10 @@
         </p>
 
         <div class="hero-terminal" aria-label="Terminal CTI">
-          <span class="term-prompt">daniel@cti-ops:~/threat-intel$</span>
+          <span class="term-prompt">daniel@cti-ops:~/argos-cti$</span>
           <div class="term-line">
             <span>&gt;</span>
-            <span id="typedCmd">hunt.py --extract-iocs --mitre ATT&amp;CK --hunt</span>
+            <span id="typedCmd">./argos ui --listen 127.0.0.1:8080 --triage --stix21</span>
             <span class="term-cursor"></span>
           </div>
         </div>
@@ -483,15 +483,16 @@
             <span class="case-badge">Threat Intelligence</span>
           </div>
 
-          <h3>ARGOS — Threat Intelligence Investigation Framework</h3>
+          <h3>ARGOS CTI — Threat Intelligence Platform</h3>
 
           <p>
-            Framework local-first em Python com persistência SQLite, normalização determinística de
-            IOCs, rastreamento epistêmico, pivot limitado em grafo, exportação STIX 2.1 e Web UI local.
+            Plataforma local-first em Go com persistência SQLite e Web UI embarcada em fluxo de 5 etapas,
+            com normalização e defang de IOCs, enriquecimento concorrente (AbuseIPDB, VirusTotal, OTX e CrowdSec),
+            evidências com SHA-256, pivot por profundidade e exportação STIX 2.1, Markdown, CSV e JSON.
           </p>
 
           <div class="case-meta">
-            <span class="tag-mini">Python</span>
+            <span class="tag-mini">Go</span>
             <span class="tag-mini">SQLite</span>
             <span class="tag-mini">STIX 2.1</span>
             <span class="tag-mini">Web UI</span>
@@ -651,9 +652,9 @@
           <span class="tag">CyberChef</span>
           <span class="tag">VirusTotal</span>
           <span class="tag">ANY.RUN</span>
-          <span class="tag">Python</span>
           <span class="tag">Go</span>
           <span class="tag">Rust</span>
+          <span class="tag">Python</span>
           <span class="tag">Bash</span>
         </div>
       </div>
